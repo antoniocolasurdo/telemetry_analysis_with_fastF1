@@ -1,4 +1,6 @@
 # Analisi della Telemetria F1 mediante Elaborazione dei Segnali e Machine Learning
+[![DOI](https://zenodo.org/badge/1221437672.svg)](https://doi.org/10.5281/zenodo.20206179)
+(https://doi.org/10.5281/zenodo.20206179)
 
 Repository di codice associato alla tesi di laurea di **Antonio Colasurdo**.
 
